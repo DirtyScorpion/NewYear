@@ -9,7 +9,8 @@ if today.month == 1 and today.day == 1:
     print("НГ Сегодня! Ура!") 
 else:    
     days_left = (new_year - today).days
-##    print("До НГ осталось",days_left,"дней")
+    print("До НГ осталось",days_left,"дней")
+
 
 
 
